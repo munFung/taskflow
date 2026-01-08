@@ -1,0 +1,38 @@
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.iml
+.DS_Store
+.classpath
+.project
+.settings/
+.factorypath
+
+# Backend (Java/Spring Boot/Maven)
+backend/target/
+backend/help.md
+backend/.mvn/wrapper/
+backend/mvnw
+backend/mvnw.cmd
+*.class
+*.log
+*.jar
+*.war
+
+# Frontend (Node/React/Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.eslintcache
+
+# OS
+Thumbs.db
